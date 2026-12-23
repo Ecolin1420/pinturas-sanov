@@ -3,18 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Actividad 1.1 - Interfaz Web</title>
+  <title>Pinturas SANOV | La Web del Color</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-  <header id="inicio">
-    <h1>Mi Sitio Web con HTML5</h1>
+  <header id="inicio" style="background-color: #0f172a; color: #ffffff; text-align: center; padding: 28px 16px;">
+    <h1 style="margin: 0; font-size: 2.2rem; letter-spacing: 2px; font-weight: 800;">
+      PINTURAS SANOV
+    </h1>
+    <p style="margin: 6px 0 20px; font-size: 1rem; letter-spacing: 3px; color: #93c5fd; font-weight: 600;">
+      LA WEB DEL COLOR
+    </p>
     <nav aria-label="Navegación principal">
       <ul>
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#presentacion">Presentación</a></li>
-        <li><a href="#informacion">Información</a></li>
+        <li><a href="#informacion">Catálogo</a></li>
+        <li><a href="#pagos-envios">Pagos y envíos</a></li>
         <li><a href="#multimedia">Multimedia</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
@@ -22,13 +28,13 @@
   </header>
 
   <main>
-<section id="presentacion">
+    <section id="presentacion">
       <h2>Presentación</h2>
       <p>
         Bienvenido a nuestro espacio de consulta y cotización de productos para repintado automotriz.
         Aquí puedes revisar el catálogo de abrasivos, rellenadores, esmaltes acrílicos, transparentes y
         tintas base para solicitar tu pedido o cotización. Los cuales serán con productos de excelente calidad
-        mostrandote las eficiencias de la marca 3M Y PPG.
+        mostrándote las eficiencias de la marca 3M y PPG.
       </p>
       <img
         src="IMAGENES/PINTURASSANOV.jpeg"
@@ -39,43 +45,42 @@
 
     <section id="multimedia">
       <h2>Sección multimedia</h2>
-<div>
+      <div>
         <h3>Audio informativo</h3>
         <audio controls>
           <source src="PROYECTOS/Presentacion.mp4" type="audio/mpeg">
           Tu navegador no soporta la reproducción de audio en HTML5.
         </audio>
       </div>
- <div>
+      <div>
         <h3>Video demostrativo</h3>
         <video width="560" height="315" controls>
           <source src="PROYECTOS/Lijas-blue.mp4" type="video/mp4">
           Tu navegador no soporta la reproducción de video en HTML5.
         </video>
       </div>
-
       <div>
         <h3>Imágenes de referencia</h3>
         <figure>
           <img
             src="PROYECTOS/mc260.jpg"
-            alt="Pintura sobre codigo y transparente de altos solidos"
+            alt="Pintura sobre código y transparente de altos sólidos"
             width="320"
           >
-          <figcaption>Pintura sobre codigo y transparente de altos solidos.</figcaption>
+          <figcaption>Pintura sobre código y transparente de altos sólidos.</figcaption>
         </figure>
         <figure>
           <img
             src="PROYECTOS/pintura (1).jpg"
-            alt="Linea de pintura OMNI PPG"
+            alt="Línea de pintura OMNI PPG"
             width="320"
           >
-          <figcaption>Lineas de pintura OMNI PPG.</figcaption>
+          <figcaption>Líneas de pintura OMNI PPG.</figcaption>
         </figure>
       </div>
     </section>
 
- <section id="informacion">
+    <section id="informacion">
       <h2>Catálogo oficial de productos y precios</h2>
       <p>
         Línea automotriz: abrasivos, masillas y rellenadores, esmaltes acrílicos, transparentes y tintas base.
@@ -190,8 +195,8 @@
             <td>$3,600.00</td>
           </tr>
           <tr>
-            <td>DCH3085</td>
-            <td>Endurecedor</td>
+            <td>DCH3085-B</td>
+            <td>Endurecedor (revisar clave de catálogo)</td>
             <td>Litro</td>
             <td>$960.00</td>
           </tr>
@@ -227,7 +232,27 @@
           </tr>
         </tbody>
       </table>
-</section>
+    </section>
+
+    <section id="pagos-envios">
+      <h2>Métodos de pago y logística de envío</h2>
+      <p>
+        <em>Nota de etapa:</em> En esta versión del escaparate los métodos y tarifas se muestran de forma
+        informativa como referencia previa a la habilitación de pasarela productiva.
+      </p>
+      <h3>Métodos de pago</h3>
+      <ul>
+        <li>Transferencia bancaria SPEI (confirmación con comprobante).</li>
+        <li>PayPal / Mercado Pago (enlaces de cobro bajo cotización).</li>
+        <li>Pago en efectivo o terminal al recoger en punto acordado.</li>
+      </ul>
+      <h3>Envíos y cobertura</h3>
+      <ul>
+        <li><strong>Local (Temoaya, Otzolotepec y zonas cercanas):</strong> entrega directa o punto medio a coordinar.</li>
+        <li><strong>Regional (Toluca y Valle de Toluca):</strong> tarifa sujeta a volumen y ruta.</li>
+        <li><strong>Foráneo:</strong> cotización por peso/embalaje; recubrimientos y solventes sujetos a restricciones de paquetería.</li>
+      </ul>
+    </section>
 
     <section id="contacto">
       <h2>Pedido o cotización</h2>
@@ -278,7 +303,7 @@
     </section>
   </main>
 
-<footer>
+  <footer>
     <p>&copy; 2026 Pinturas SANOV - Todos los derechos reservados.</p>
     <nav aria-label="Redes sociales">
       <a href="https://www.facebook.com/soluciones.sanov?locale=es_LA" target="_blank" rel="noopener noreferrer">Facebook</a>
